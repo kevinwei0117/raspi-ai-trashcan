@@ -1,13 +1,56 @@
-# GreenGuard: AI Smart Recycling Bin
+# GreenGuard 🗑️♻️ – My AI Smart Recycling Bin
 
-**Kevin Wei.** A recycling bin that sorts by itself: a camera sees the item, an AI model guesses the material, and a servo tilts the tray to drop it into **Recycle** or **Trash**.
+Hey! I'm Kevin and this is GreenGuard, a trashcan that sorts your trash FOR you. You put something on the tray, the camera looks at it, the AI figures out what it is, and the tray tilts to drop it into **Recycle** or **Trash**. No more guessing which bin to use.
 
-- **Version 1** was built in September 2026 and demoed at UN General Assembly Week (UNGA81) / NYC Climate Week, Sept 22–23: Raspberry Pi 4, Pi Camera, MobileNetV2 trained on TrashNet, PCA9685 + 2 servos, 3D-printed parts I designed in Fusion 360, and a frame made from a disassembled Ender 3.
-- **Version 2** (in progress): metal-look cabinet with front doors, a "halo" camera arch, and a Raspberry Pi Zero 2 W in each bin sending photos to one shared AI server.
-- **Engineering journal:** [journal/README.md](journal/README.md)
-- **Credits:** my mentor **Parag Bhatnagar** provided the trained model and starting code (commit `fb4751d`); my dad helped build the divider. I used an AI assistant for debugging help, parts research and early concept visuals.
+## How it works
+1. The Pi camera is always watching the tray
+2. When something new lands on the tray and stops moving, it crops a picture of just the item
+3. The AI model (MobileNetV2 trained on the TrashNet dataset) guesses what it is: cardboard, glass, metal, paper, plastic, or trash
+4. Cardboard, glass, metal, paper and plastic go to **Recycle**. Trash (or anything the AI isn't sure about) goes to **Trash**
+5. The servos rotate and tilt the tray to drop it in the right side, then reset for the next item
 
-Run it on the Pi: `python -m src.smart_bin` (see below for setup).
+## What I built it with (version 1)
+- Raspberry Pi 4 (8GB) + Pi Camera
+- PCA9685 servo driver + 2 servos (one rotates, one tilts)
+- A used 8 gallon trashcan I got for $30
+- The frame is from an old Ender 3 3D printer I took apart
+- 3D printed parts I designed in Fusion 360 (tray, servo platform, battery boxes, screen holder)
+- A little monitor that shows what the camera sees and what the AI thinks
+- A shutdown button so I can turn it off safely without a keyboard
+
+## The journey so far
+- **September 2026:** built the whole thing in about a week, fixed a TON of bugs (the worst one was the night before my flight when the servos stopped working because two stripped wires were touching 😭)
+- **September 22–23, 2026:** brought GreenGuard to UN General Assembly Week and NYC Climate Week in New York, showed it to a bunch of people and got feedback
+- **Now:** working on version 2
+
+## Version 2 (in progress)
+Based on the feedback I got in New York:
+- Make it look clean, like a real product (metal look, no wires showing)
+- Front doors so you can actually take the trash out easily (v1 was really hard to empty lol)
+- Bigger, so it fits normal stuff like bottles, cups and takeout boxes
+- A cheap Raspberry Pi Zero 2 W in each bin that sends pictures to one main AI server, so I don't need a Pi 4 in every single trashcan
+- Runs from one wall plug instead of batteries
+
+## My journal
+Everything I did day by day is in [journal/README.md](journal/README.md)
+
+## Run it
+On the Pi:
+```bash
+cd ~/raspi-ai-trashcan
+source ~/servo-env/bin/activate
+python -m src.smart_bin
+```
+Add `--no-preview` if you don't have a screen plugged in.
+
+## Shoutouts
+- My mentor **Parag Bhatnagar** for the trained AI model and the starting code
+- My dad for helping me build the divider
+- My mom for taking me to New York
+
+---
+
+*Below are the original notes from the starting code.*
 
 ---
 
