@@ -25,17 +25,19 @@ Hey! I'm Kevin and this is GreenGuard, a trashcan that sorts your trash FOR you.
 **Parts list for version 2:** [bom.csv](bom.csv)
 
 ## CAD files
-All my Fusion 360 source files are in the [CAD](CAD) folder:
+All my Fusion 360 parts are in the [CAD](CAD) folder, as STEP (opens in any CAD program) and Fusion source (.f3d):
 
-- [Greenguard trashcan.f3d](CAD/Greenguard%20trashcan.f3d)
-- [SERVO TRAY.f3d](CAD/SERVO%20TRAY.f3d)
-- [SERVO plate 3.0.f3d](CAD/SERVO%20plate%203.0.f3d)
-- [big charger box.f3d](CAD/big%20charger%20box.f3d)
-- [button box thing.f3d](CAD/button%20box%20thing.f3d)
-- [charging box.f3d](CAD/charging%20box.f3d)
-- [screen box underpart (~recovered).f3d](CAD/screen%20box%20underpart%20%28~recovered%29.f3d)
-- [servo platform.f3d](CAD/servo%20platform.f3d)
-- [servo trey bottom plate.f3d](CAD/servo%20trey%20bottom%20plate.f3d)
+| Part | STEP | Fusion 360 |
+|---|---|---|
+| Greenguard trashcan | [Greenguard trashcan.step](CAD/Greenguard%20trashcan.step) | [Greenguard trashcan.f3d](CAD/Greenguard%20trashcan.f3d) |
+| SERVO TRAY | [SERVO TRAY.step](CAD/SERVO%20TRAY.step) | [SERVO TRAY.f3d](CAD/SERVO%20TRAY.f3d) |
+| SERVO plate 3.0 | [SERVO plate 3.0.step](CAD/SERVO%20plate%203.0.step) | [SERVO plate 3.0.f3d](CAD/SERVO%20plate%203.0.f3d) |
+| big charger box | [big charger box.step](CAD/big%20charger%20box.step) | [big charger box.f3d](CAD/big%20charger%20box.f3d) |
+| button box thing | [button box thing.step](CAD/button%20box%20thing.step) | [button box thing.f3d](CAD/button%20box%20thing.f3d) |
+| charging box | [charging box.step](CAD/charging%20box.step) | [charging box.f3d](CAD/charging%20box.f3d) |
+| screen box underpart (~recovered) | [screen box underpart (~recovered).step](CAD/screen%20box%20underpart%20%28~recovered%29.step) | [screen box underpart (~recovered).f3d](CAD/screen%20box%20underpart%20%28~recovered%29.f3d) |
+| servo platform | [servo platform.step](CAD/servo%20platform.step) | [servo platform.f3d](CAD/servo%20platform.f3d) |
+| servo trey bottom plate | [servo trey bottom plate.step](CAD/servo%20trey%20bottom%20plate.step) | [servo trey bottom plate.f3d](CAD/servo%20trey%20bottom%20plate.f3d) |
 
 ## What I built it with (version 1)
 - Raspberry Pi 4 (8GB) + Pi Camera
