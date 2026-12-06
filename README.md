@@ -1,4 +1,4 @@
-# GreenGuard 🗑️♻️ – My AI Smart Recycling Bin
+# GreenGuard – My AI Smart Recycling Binn that will chance the woerld
 
 Hey! I'm Kevin and this is GreenGuard, a trashcan that sorts your trash FOR you. You put something on the tray, the camera looks at it, the AI figures out what it is, and the tray tilts to drop it into **Recycle** or **Trash**. No more guessing which bin to use.
 
