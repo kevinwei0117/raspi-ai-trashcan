@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760" font-family="Inter, Helvetica, Arial, sans-serif">
+  <rect width="1200" height="760" fill="#ffffff"/>
+  <text x="40" y="52" font-size="28" font-weight="700" fill="#1c2421">GreenGuard v1 wiring</text>
+  <text x="40" y="82" font-size="16" fill="#5d6b66">Raspberry Pi 4 · PCA9685 servo driver · 2 servos · Pi Camera · monitor · shutdown button</text>
+
+  <!-- Raspberry Pi 4 -->
+  <rect x="60" y="150" width="330" height="430" rx="14" fill="#e8f4ec" stroke="#1f7a4d" stroke-width="3"/>
+  <text x="80" y="185" font-size="20" font-weight="700" fill="#1c2421">Raspberry Pi 4 (8GB)</text>
+  <g font-size="15" fill="#1c2421">
+    <text x="80" y="230">Pin 1  · 3.3V</text>
+    <text x="80" y="265">Pin 3  · GPIO2 (SDA)</text>
+    <text x="80" y="300">Pin 5  · GPIO3 (SCL)</text>
+    <text x="80" y="335">Pin 6  · GND</text>
+    <text x="80" y="395">Pin 40 · GPIO21</text>
+    <text x="80" y="430">Pin 39 · GND</text>
+    <text x="80" y="490">CSI camera port</text>
+    <text x="80" y="525">micro-HDMI</text>
+    <text x="80" y="560">USB-C power</text>
+  </g>
+
+  <!-- PCA9685 -->
+  <rect x="560" y="150" width="300" height="250" rx="14" fill="#e6eefc" stroke="#2b6fd6" stroke-width="3"/>
+  <text x="580" y="185" font-size="20" font-weight="700" fill="#1c2421">PCA9685 (I2C 0x40)</text>
+  <g font-size="15" fill="#1c2421">
+    <text x="580" y="230">VCC</text><text x="580" y="265">SDA</text><text x="580" y="300">SCL</text><text x="580" y="335">GND</text>
+    <text x="700" y="230">V+ (screw terminal)</text><text x="700" y="265">GND (screw terminal)</text>
+    <text x="700" y="320">Channel 8</text><text x="700" y="365">Channel 11</text>
+  </g>
+
+  <!-- I2C wires -->
+  <g stroke-width="3" fill="none">
+    <path d="M390 225 H560" stroke="#d1242f"/>
+    <path d="M390 260 H560" stroke="#2b6fd6"/>
+    <path d="M390 295 H560" stroke="#e3a008"/>
+    <path d="M390 330 H560" stroke="#1c2421"/>
+  </g>
+  <g font-size="13" fill="#5d6b66"><text x="430" y="218">3.3V → VCC</text><text x="430" y="253">SDA</text><text x="430" y="288">SCL</text><text x="430" y="323">GND</text></g>
+
+  <!-- Servos -->
+  <rect x="960" y="285" width="200" height="60" rx="10" fill="#f3f4f5" stroke="#1c2421" stroke-width="2"/>
+  <text x="975" y="313" font-size="16" font-weight="700">Rotate servo</text><text x="975" y="334" font-size="13" fill="#5d6b66">0° Recycle · 180° Trash</text>
+  <rect x="960" y="355" width="200" height="60" rx="10" fill="#f3f4f5" stroke="#1c2421" stroke-width="2"/>
+  <text x="975" y="383" font-size="16" font-weight="700">Tilt servo</text><text x="975" y="404" font-size="13" fill="#5d6b66">30° flat · 120° drop</text>
+  <path d="M860 315 H960" stroke="#7a4f2a" stroke-width="3"/>
+  <path d="M860 360 H910 V385 H960" stroke="#7a4f2a" stroke-width="3" fill="none"/>
+
+  <!-- Servo battery -->
+  <rect x="560" y="470" width="300" height="80" rx="12" fill="#fff6e5" stroke="#b7791f" stroke-width="3"/>
+  <text x="580" y="503" font-size="17" font-weight="700">Servo battery pack</text>
+  <text x="580" y="527" font-size="13" fill="#5d6b66">USB cable stripped to bare + / − wires</text>
+  <path d="M760 470 V420 H690 V224" stroke="#d1242f" stroke-width="3" fill="none"/>
+  <path d="M800 470 V430 H880 V262 H860" stroke="#1c2421" stroke-width="3" fill="none"/>
+  <text x="890" y="455" font-size="13" fill="#b7791f">separate from the Pi's power</text>
+
+  <!-- Button -->
+  <rect x="160" y="620" width="230" height="70" rx="12" fill="#fdecec" stroke="#d1242f" stroke-width="3"/>
+  <text x="180" y="650" font-size="16" font-weight="700">Shutdown button</text>
+  <text x="180" y="672" font-size="13" fill="#5d6b66">hold 2 s → safe shutdown</text>
+  <path d="M60 390 H30 V655 H160" stroke="#d1242f" stroke-width="3" fill="none"/>
+  <path d="M60 425 H45 V672 H160" stroke="#1c2421" stroke-width="3" fill="none"/>
+
+  <!-- Camera, monitor, Pi power -->
+  <rect x="470" y="600" width="170" height="50" rx="10" fill="#f3f4f5" stroke="#1c2421" stroke-width="2"/><text x="485" y="631" font-size="15" font-weight="700">Pi Camera</text>
+  <rect x="680" y="600" width="170" height="50" rx="10" fill="#f3f4f5" stroke="#1c2421" stroke-width="2"/><text x="695" y="631" font-size="15" font-weight="700">7" monitor</text>
+  <rect x="890" y="600" width="230" height="50" rx="10" fill="#f3f4f5" stroke="#1c2421" stroke-width="2"/><text x="905" y="631" font-size="15" font-weight="700">USB-C battery (Pi)</text>
+  <path d="M390 485 H430 V625 H470" stroke="#5d6b66" stroke-width="3" fill="none"/>
+  <path d="M390 520 H440 V700 H765 V650" stroke="#5d6b66" stroke-width="3" fill="none"/>
+  <path d="M390 555 H450 V715 H1005 V650" stroke="#5d6b66" stroke-width="3" fill="none"/>
+  <text x="40" y="745" font-size="13" fill="#5d6b66">The monitor has its own power. All grounds are shared through the PCA9685 GND. Servo signal wires plug into the PCA9685 channel headers.</text>
+</svg>

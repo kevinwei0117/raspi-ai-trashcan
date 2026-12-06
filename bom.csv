@@ -1,0 +1,19 @@
+Part,Quantity,Price each (USD),Link,Why
+Raspberry Pi Zero 2 W,1,15.00,https://raspberrypi.com/products/raspberry-pi-zero-2-w,Computer in the bin: camera + servo + lights
+Raspberry Pi Camera Module 3 Wide,1,43.99,https://www.waveshare.com/raspberry-pi-camera-module-3.htm?sku=23944,Wide camera above the tray
+Raspberry Pi Zero camera cable,1,6.00,https://www.adafruit.com/product/3157,Required to connect the camera to a Pi Zero
+SanDisk 32GB microSD card,1,15.00,https://www.walmart.com/ip/724798945,Storage for the Pi Zero
+Brushed silver ACM panel 36x48x1/8in,2,71.27,https://www.homedepot.com/p/308670331,Metal-look sides back and doors
+2020 corner bracket set (20 brackets + 40 T-nuts + 40 screws),1,24.58,https://www.homedepot.com/p/KIWDZFU-10Sets-2020-Corner-Bracket-Connectors-for-Aluminum-Extrusion-Profile-6mm-Slot-Industrial-Projects-Silver-22PH005323/336433971,Cabinet frame (extrusions reused from my Ender 3)
+Sterilite 13 gallon trash can 2-pack,1,33.92,https://www.walmart.com/ip/Sterilite-13-Gallon-Trash-Can-Plastic-Swing-Top-Kitchen-Trash-Can-White/375139480,The two bins that slide out
+20kg metal gear servo (DS3218 type) 180deg,1,20.00,https://ca.robotshop.com/products/yahboom-yahboom-20kg-digital-servo-motor-w-full-metal-gear-waterproof-180deg-control-angle-high-torque-rc-model,Tilts the tray left/right
+608ZZ bearings 10-pack,1,8.88,https://vxb.com/products/10-pack-608zz-bearing-8x22x7-sealed-ball-bearings,Carry the tray weight
+8mm 304 stainless rod 300mm 2-pack,1,13.99,https://www.walmart.com/ip/808320399,Tray pivot shaft
+M3 brass heat-set inserts 50-pack,1,5.95,https://www.adafruit.com/products/4255,Strong screw joints in printed parts
+M3 x 10mm socket head screws 100-pack,1,6.49,https://www.zoro.com/zoro-select-m3-050-socket-head-cap-screw-socket-zinc-plated-steel-10-mm-length-100-pk-m071600300010/i/G2651008,Screws for the inserts and mounts
+SUNLU PETG filament black 1kg,2,19.99,https://www.newegg.com/black-sunlu-petg-filament-1-75-mm/p/2AR-00CD-000A1,Top deck halo tray hinges runners and mounts
+VL53L0X distance sensor,1,14.95,https://www.adafruit.com/product/3317,Wakes the camera when an item lands
+WS2812 RGB LED strip 1m 60 LEDs,1,4.99,https://www.waveshare.com/product/rgb-5050-5v-ip65-60d-1m.htm,Halo light and underglow
+5V 4A power supply,1,14.95,https://www.adafruit.com/product/1466,One wall plug for the whole bin
+DC barrel jack to screw terminal adapter,1,2.00,https://www.adafruit.com/product/368,Connects the power supply
+WAGO 221 lever nut combo kit 40-pack,1,29.98,https://www.homedepot.com/p/WAGO-221-Lever-Nut-Combo-Kit-40-pack-887-0408/336511597,Safe wiring (no bare stripped wires)

@@ -9,6 +9,21 @@ Hey! I'm Kevin and this is GreenGuard, a trashcan that sorts your trash FOR you.
 4. Cardboard, glass, metal, paper and plastic go to **Recycle**. Trash (or anything the AI isn't sure about) goes to **Trash**
 5. The servos rotate and tilt the tray to drop it in the right side, then reset for the next item
 
+## Pictures
+![GreenGuard v1](journal/img/nov14/greenguard-v1-photo.jpg)
+
+**3D parts I designed in Fusion 360**
+
+| Final tray (SERVO plate 3.0) | Servo platform | Big charger box | Screen holder |
+|---|---|---|---|
+| ![](journal/img/day00/servo-plate-3.0-final.webp) | ![](journal/img/day00/servo-platform.webp) | ![](journal/img/day00/big-charger-box-v2.webp) | ![](journal/img/day00/screen-box-underpart.webp) |
+
+**Wiring (schematic)**
+
+![Wiring diagram](docs/wiring-v1.png)
+
+**Parts list for version 2:** [bom.csv](bom.csv)
+
 ## What I built it with (version 1)
 - Raspberry Pi 4 (8GB) + Pi Camera
 - PCA9685 servo driver + 2 servos (one rotates, one tilts)
