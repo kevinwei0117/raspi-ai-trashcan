@@ -35,6 +35,7 @@ All my Fusion 360 source files are in the [CAD](CAD) folder:
 - [charging box.f3d](CAD/charging%20box.f3d)
 - [screen box underpart (~recovered).f3d](CAD/screen%20box%20underpart%20%28~recovered%29.f3d)
 - [servo platform.f3d](CAD/servo%20platform.f3d)
+- [servo trey bottom plate.f3d](CAD/servo%20trey%20bottom%20plate.f3d)
 
 ## What I built it with (version 1)
 - Raspberry Pi 4 (8GB) + Pi Camera
