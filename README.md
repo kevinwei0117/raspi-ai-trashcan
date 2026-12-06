@@ -1,4 +1,18 @@
-# Trash Classifier
+# GreenGuard: AI Smart Recycling Bin
+
+**Kevin Wei.** A recycling bin that sorts by itself: a camera sees the item, an AI model guesses the material, and a servo tilts the tray to drop it into **Recycle** or **Trash**.
+
+- **Version 1** was built in September 2026 and demoed at UN General Assembly Week (UNGA81) / NYC Climate Week, Sept 22–23: Raspberry Pi 4, Pi Camera, MobileNetV2 trained on TrashNet, PCA9685 + 2 servos, 3D-printed parts I designed in Fusion 360, and a frame made from a disassembled Ender 3.
+- **Version 2** (in progress): metal-look cabinet with front doors, a "halo" camera arch, and a Raspberry Pi Zero 2 W in each bin sending photos to one shared AI server.
+- **Engineering journal:** [journal/README.md](journal/README.md)
+- **Credits:** my mentor **Parag Bhatnagar** provided the trained model and starting code (commit `fb4751d`); my dad helped build the divider. I used an AI assistant for debugging help, parts research and early concept visuals.
+
+Run it on the Pi: `python -m src.smart_bin` (see below for setup).
+
+---
+
+## Original project notes (from the starting code)
+
 
 Points a camera at an object, classifies it with a MobileNetV2 model
 fine-tuned on TrashNet, and sorts it into one of 4 bins: `glass`, `metal`,
